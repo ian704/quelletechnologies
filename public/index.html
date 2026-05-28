@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="google6de3abed1e0f7e17" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quelle Technologies Limited | Appliance Repair & IT Solutions Nairobi</title>
+<meta name="description" content="Quelle Technologies Limited – Professional appliance repair, IT solutions, digital marketing & medical equipment maintenance in Nairobi. Open 24 hours. Call 0742 245720.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0f172a;
+  --navy-light:#1e293b;
+  --red:#dc2626;
+  --red-dark:#b91c1c;
+  --red-light:#fef2f2;
+  --gray:#64748b;
+  --gray-light:#f1f5f9;
+  --white:#ffffff;
+  --border:#e2e8f0;
+  --radius-sm:8px;
+  --radius-md:12px;
+  --radius-lg:16px;
+  --radius-xl:24px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--navy);font-size:15px;line-height:1.6;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.75rem 5%;
+  background:rgba(255,255,255,0.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo-img{height:52px;width:auto;object-fit:contain;display:block}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--navy);font-size:.82rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--red)}
+.nav-cta{
+  background:var(--red);color:white;padding:.5rem 1.25rem;
+  border-radius:var(--radius-sm);font-weight:700;font-size:.78rem;
+  text-decoration:none;letter-spacing:0.01em;transition:all .2s;
+  display:flex;align-items:center;gap:5px
+}
+.nav-cta:hover{background:var(--red-dark);transform:translateY(-1px)}
+
+/* ── HERO ── */
+.hero{
+  min-height:90vh;display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:3rem;padding:7rem 5% 4rem;background:var(--navy);overflow:hidden
+}
+.hero-left{padding-left:2%}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);
+  color:rgba(255,255,255,0.7);padding:.4rem 1rem;border-radius:100px;
+  font-size:.72rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;
+  margin-bottom:1.5rem
+}
+.hero-badge span{width:6px;height:6px;background:#22c55e;border-radius:50%;display:inline-block;animation:pulse 2s infinite}
+.hero h1{color:var(--white);font-size:clamp(2.5rem,5vw,4rem);font-weight:800;line-height:1.1;letter-spacing:-0.03em;margin-bottom:1.25rem}
+.hero h1 em{color:var(--red);font-style:normal}
+.hero-desc{color:rgba(255,255,255,0.55);font-size:1rem;max-width:420px;margin-bottom:2rem;line-height:1.7}
+.hero-checks{display:flex;flex-direction:column;gap:.6rem;margin-bottom:2rem}
+.hero-checks li{display:flex;align-items:center;gap:.5rem;color:rgba(255,255,255,0.7);font-size:.85rem;font-weight:500}
+.hero-checks li::before{content:'✓';color:#22c55e;font-weight:700;font-size:.9rem}
+.hero-btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn-primary{
+  background:var(--red);color:white;padding:.85rem 1.75rem;
+  border-radius:var(--radius-sm);font-weight:700;font-size:.9rem;
+  text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px
+}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-2px);box-shadow:0 10px 30px rgba(220,38,38,0.3)}
+.btn-outline{
+  border:1.5px solid rgba(255,255,255,0.2);color:white;padding:.85rem 1.75rem;
+  border-radius:var(--radius-sm);font-weight:600;font-size:.9rem;
+  text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px
+}
+.btn-outline:hover{border-color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.05)}
+.hero-rating{
+  display:flex;align-items:center;gap:1.5rem;margin-top:2.5rem;
+  padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.1)
+}
+.rating-stars{color:#fbbf24;font-size:1.1rem;letter-spacing:2px}
+.rating-text{color:rgba(255,255,255,0.5);font-size:.8rem;font-weight:500}
+.rating-text strong{color:white;font-weight:700}
+
+/* ── FLYER SLIDESHOW ── */
+.hero-right{
+  position:relative;height:100%;display:flex;align-items:center;justify-content:center
+}
+.flyer-slideshow{
+  position:relative;width:100%;max-width:420px;border-radius:var(--radius-xl);
+  overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,0.4);
+  border:1px solid rgba(255,255,255,0.1);background:var(--navy);
+}
+.flyer-track{
+  position:relative;width:100%;height:520px;
+}
+.flyer-slide{
+  position:absolute;top:0;left:0;width:100%;height:100%;
+  opacity:0;transition:opacity .6s cubic-bezier(.4,0,.2,1);
+  pointer-events:none;display:flex;align-items:center;justify-content:center;
+  padding:1rem;
+}
+.flyer-slide.active{
+  opacity:1;pointer-events:auto;
+}
+.flyer-slide img{
+  width:100%;height:100%;object-fit:contain;display:block;
+  border-radius:var(--radius-md);
+}
+.flyer-dots{
+  position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);
+  display:flex;gap:.5rem;z-index:10;
+}
+.flyer-dot{
+  width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,0.3);
+  cursor:pointer;transition:all .3s;border:none;
+}
+.flyer-dot.active{background:var(--red);width:24px;border-radius:4px}
+.flyer-arrow{
+  position:absolute;top:50%;transform:translateY(-50%);
+  background:rgba(255,255,255,0.15);border:none;color:white;
+  width:40px;height:40px;border-radius:50%;cursor:pointer;
+  font-size:1rem;display:flex;align-items:center;justify-content:center;
+  transition:all .3s;z-index:20;backdrop-filter:blur(4px);
+}
+.flyer-arrow:hover{background:rgba(255,255,255,0.3);transform:translateY(-50%) scale(1.1)}
+.flyer-prev{left:.75rem}
+.flyer-next{right:.75rem}
+
+/* ── TRUST BAR ── */
+.trust-bar{
+  background:var(--gray-light);padding:1.25rem 5%;
+  display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;
+  border-bottom:1px solid var(--border)
+}
+.trust-item{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;color:var(--navy)}
+.trust-item svg{color:var(--red);width:18px;height:18px}
+
+/* ── SECTIONS ── */
+section{padding:5rem 5%}
+.sec-header{text-align:center;max-width:600px;margin:0 auto 3rem}
+.sec-label{
+  display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;
+  color:var(--red);background:var(--red-light);padding:.3rem .9rem;border-radius:100px;margin-bottom:.75rem
+}
+.sec-title{font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:800;color:var(--navy);letter-spacing:-0.02em;line-height:1.2;margin-bottom:.75rem}
+.sec-sub{color:var(--gray);font-size:.95rem;line-height:1.7}
+
+/* ── SERVICES ── */
+.services-sec{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.svc-card{
+  background:var(--white);border:1.5px solid var(--border);
+  border-radius:var(--radius-lg);padding:2rem;transition:all .3s;position:relative;overflow:hidden
+}
+.svc-card:hover{border-color:var(--red);transform:translateY(-4px);box-shadow:0 20px 40px rgba(15,23,42,0.08)}
+.svc-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s
+}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon{
+  width:56px;height:56px;border-radius:var(--radius-md);
+  display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.25rem;
+  background:var(--red-light)
+}
+.svc-card h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:.5rem}
+.svc-card p{font-size:.85rem;color:var(--gray);line-height:1.6;margin-bottom:1rem}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:.35rem}
+.svc-list li{font-size:.78rem;color:var(--gray);display:flex;align-items:center;gap:6px;font-weight:500}
+.svc-list li::before{content:'→';color:var(--red);font-weight:700;font-size:.8rem}
+.svc-link{
+  display:inline-flex;align-items:center;gap:4px;margin-top:1.25rem;
+  color:var(--red);font-size:.82rem;font-weight:700;text-decoration:none;transition:gap .2s
+}
+.svc-link:hover{gap:8px}
+
+/* ── ABOUT ── */
+.about-sec{background:var(--gray-light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-visual{
+  background:var(--navy);border-radius:var(--radius-xl);padding:2.5rem;position:relative;overflow:hidden
+}
+.about-visual::before{
+  content:'';position:absolute;top:-50%;right:-30%;width:300px;height:300px;
+  background:var(--red);border-radius:50%;opacity:.1;filter:blur(60px)
+}
+.about-metric-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-bottom:2rem}
+.about-metric{
+  background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+  border-radius:var(--radius-md);padding:1.25rem;text-align:center
+}
+.about-metric-num{font-size:1.8rem;font-weight:800;color:var(--white);line-height:1}
+.about-metric-lbl{font-size:.65rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.08em;margin-top:.25rem;font-weight:600}
+.about-phone{
+  background:var(--red);border-radius:var(--radius-md);padding:1.25rem;
+  display:flex;align-items:center;justify-content:center;gap:.75rem;text-decoration:none;
+  transition:all .2s
+}
+.about-phone:hover{background:var(--red-dark);transform:translateY(-2px)}
+.about-phone span{color:white;font-weight:800;font-size:1.1rem;letter-spacing:0.02em}
+.about-phone .icon{font-size:1.4rem}
+.about-content h3{font-size:1.8rem;font-weight:800;color:var(--navy);margin-bottom:1rem;line-height:1.3}
+.about-content > p{color:var(--gray);font-size:.9rem;line-height:1.7;margin-bottom:2rem}
+.about-features{display:flex;flex-direction:column;gap:1.25rem}
+.about-feature{display:flex;gap:1rem}
+.about-feature-icon{
+  width:40px;height:40px;border-radius:var(--radius-sm);background:var(--red-light);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0
+}
+.about-feature h4{font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:.25rem}
+.about-feature p{font-size:.82rem;color:var(--gray);line-height:1.5}
+
+/* ── PROCESS ── */
+.process-sec{background:var(--navy)}
+.process-sec .sec-header *{color:var(--white)}
+.process-sec .sec-sub{color:rgba(255,255,255,0.5)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.step-card{
+  background:var(--navy-light);border:1px solid rgba(255,255,255,0.08);
+  border-radius:var(--radius-lg);padding:2rem 1.5rem;position:relative;transition:all .3s
+}
+.step-card:hover{background:rgba(255,255,255,0.03);border-color:rgba(255,255,255,0.15);transform:translateY(-4px)}
+.step-num{
+  position:absolute;top:1.25rem;right:1.25rem;
+  font-size:2.5rem;font-weight:800;color:rgba(255,255,255,0.04);line-height:1
+}
+.step-icon{font-size:2rem;margin-bottom:1.25rem;display:block}
+.step-card h4{color:var(--white);font-weight:700;margin-bottom:.5rem;font-size:1rem}
+.step-card p{font-size:.82rem;color:rgba(255,255,255,0.45);line-height:1.6}
+
+/* ── REVIEWS ── */
+.reviews-sec{background:var(--white)}
+.review-summary{
+  background:var(--navy);border-radius:var(--radius-xl);padding:2.5rem;
+  display:flex;align-items:center;gap:3rem;margin-bottom:3rem;flex-wrap:wrap
+}
+.review-summary-left{text-align:center}
+.review-big-num{font-size:4rem;font-weight:800;color:var(--white);line-height:1}
+.review-big-stars{color:#fbbf24;font-size:1.2rem;letter-spacing:3px;margin:.5rem 0}
+.review-big-label{color:rgba(255,255,255,0.4);font-size:.78rem;font-weight:500}
+.review-bars{flex:1;min-width:250px}
+.review-bar-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.5rem}
+.review-bar-label{font-size:.75rem;color:rgba(255,255,255,0.5);width:20px;font-weight:600}
+.review-bar-track{flex:1;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden}
+.review-bar-fill{height:100%;background:var(--red);border-radius:3px}
+.review-bar-count{font-size:.7rem;color:rgba(255,255,255,0.35);width:18px;text-align:right}
+.review-badge{
+  background:var(--white);border-radius:var(--radius-md);padding:1rem 1.5rem;
+  display:flex;align-items:center;gap:.75rem
+}
+.review-badge .g-icon{
+  width:36px;height:36px;background:#4285f4;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-weight:800;font-size:1.1rem
+}
+.review-badge-text{font-weight:700;font-size:.85rem;color:var(--navy)}
+.review-badge-sub{font-size:.7rem;color:var(--gray)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.review-card{
+  background:var(--gray-light);border:1.5px solid var(--border);
+  border-radius:var(--radius-lg);padding:1.75rem;transition:all .2s
+}
+.review-card:hover{border-color:var(--red);transform:translateY(-3px)}
+.review-stars{color:#fbbf24;font-size:.9rem;letter-spacing:2px;margin-bottom:.75rem}
+.review-text{font-size:.85rem;line-height:1.8;margin-bottom:1.25rem;color:var(--navy);font-weight:500}
+.review-author{display:flex;align-items:center;gap:.75rem}
+.review-avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.75rem;color:white;flex-shrink:0
+}
+.review-name{font-weight:700;font-size:.85rem;color:var(--navy)}
+.review-via{font-size:.72rem;color:var(--gray);font-weight:500}
+
+/* ── CTA ── */
+.cta-sec{background:var(--red);padding:4rem 5%;text-align:center}
+.cta-sec h2{color:var(--white);font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800;margin-bottom:.75rem}
+.cta-sec p{color:rgba(255,255,255,0.8);font-size:1rem;max-width:500px;margin:0 auto 2rem;line-height:1.6}
+.cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-white{
+  background:var(--white);color:var(--red);padding:.9rem 2rem;
+  border-radius:var(--radius-sm);font-weight:800;font-size:.9rem;
+  text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px
+}
+.btn-white:hover{background:var(--red-light);transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,0.2)}
+.btn-dark{
+  background:rgba(0,0,0,0.2);color:white;padding:.9rem 2rem;
+  border-radius:var(--radius-sm);font-weight:700;font-size:.9rem;
+  text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px;
+  border:1.5px solid rgba(255,255,255,0.2)
+}
+.btn-dark:hover{background:rgba(0,0,0,0.3);border-color:rgba(255,255,255,0.4)}
+
+.contact-sec{
+  background:#f8fafc;
+}
+
+.contact-form{
+  max-width:700px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:1rem;
+  border:1px solid #e2e8f0;
+  border-radius:12px;
+  font-family:inherit;
+  font-size:.9rem;
+}
+
+.contact-form button{
+  background:#dc2626;
+  color:white;
+  border:none;
+  padding:1rem;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:700;
+}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);padding:4rem 5% 1.5rem}
+.footer-top{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand .logo-name{color:var(--white);font-size:1.1rem;font-weight:800;margin-bottom:1rem}
+.footer-brand p{font-size:.82rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-bottom:1.5rem;max-width:300px}
+.footer-contact{display:flex;flex-direction:column;gap:.6rem}
+.footer-contact a{display:flex;align-items:center;gap:.5rem;color:rgba(255,255,255,0.6);font-size:.8rem;text-decoration:none;transition:color .2s;font-weight:500}
+.footer-contact a:hover{color:var(--red)}
+.footer-contact a .icon{font-size:1rem}
+.footer-col h5{color:rgba(255,255,255,0.9);font-weight:700;font-size:.75rem;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:1.25rem}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.footer-links a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:.8rem;font-weight:500;transition:color .2s}
+.footer-links a:hover{color:var(--red)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.08);padding-top:1.5rem;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem
+}
+.footer-bottom-brand{font-weight:800;color:var(--white);font-size:.85rem;letter-spacing:0.02em}
+.footer-bottom-copy{font-size:.72rem;color:rgba(255,255,255,0.25);font-weight:500}
+
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.2)}}
+
+/* ── ABOUT PHOTO SLIDER ── */
+.about-photo-slider{
+  margin-top:3rem;
+  position:relative;
+  border-radius:var(--radius-xl);
+  overflow:hidden;
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.about-slider-track{
+  position:relative;
+  width:100%;
+  height:520px;
+  background:var(--navy-light);
+  border-radius:var(--radius-xl);
+}
+.about-slide{
+  position:absolute;
+  top:0;left:0;
+  width:100%;height:100%;
+  opacity:0;
+  transition:opacity .6s ease;
+  pointer-events:none;
+}
+.about-slide.active{
+  opacity:1;
+  pointer-events:auto;
+}
+.about-slide img{
+  width:100%;height:100%;
+  object-fit:contain;
+  display:block;
+  border-radius:var(--radius-xl);
+}
+.about-slide-caption{
+  position:absolute;
+  bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(15,23,42,0.9) 0%,rgba(15,23,42,0.4) 60%,transparent 100%);
+  color:white;
+  padding:2rem 1.5rem 1rem;
+  font-size:1rem;
+  font-weight:700;
+  border-radius:0 0 var(--radius-xl) var(--radius-xl);
+}
+.about-slider-dots{
+  display:flex;
+  justify-content:center;
+  gap:.5rem;
+  margin-top:1rem;
+}
+.about-dot{
+  width:10px;height:10px;
+  border-radius:50%;
+  border:none;
+  background:var(--border);
+  cursor:pointer;
+  transition:all .3s;
+}
+.about-dot.active{
+  background:var(--red);
+  width:28px;
+  border-radius:5px;
+}
+
+/* ── REVIEWS SLIDER ── */
+.reviews-slider-wrapper{
+  position:relative;
+  max-width:700px;
+  margin:0 auto;
+  overflow:hidden;
+}
+.reviews-track{
+  position:relative;
+  width:100%;
+  min-height:280px;
+}
+.review-slide{
+  position:absolute;
+  top:0;left:0;
+  width:100%;
+  opacity:0;
+  transition:opacity .6s ease;
+  pointer-events:none;
+}
+.review-slide.active{
+  opacity:1;
+  pointer-events:auto;
+}
+.review-slide .review-card{
+  margin:0;
+}
+.reviews-dots{
+  display:flex;
+  justify-content:center;
+  gap:.5rem;
+  margin-top:1.5rem;
+}
+.review-dot{
+  width:10px;height:10px;
+  border-radius:50%;
+  border:none;
+  background:var(--border);
+  cursor:pointer;
+  transition:all .3s;
+}
+.review-dot.active{
+  background:var(--red);
+  width:28px;
+  border-radius:5px;
+}
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:6rem}
+  .hero-right{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .steps-grid{grid-template-columns:1fr 1fr}
+  .review-summary{flex-direction:column;gap:1.5rem;text-align:center}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .flyer-track{height:400px}
+  .flyer-slideshow{max-width:340px}
+  .about-slider-track{height:400px}
+}
+@media(max-width:600px){
+  .nav-links{display:none}
+  section{padding:3rem 5%}
+  .steps-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .hero-rating{flex-direction:column;gap:1rem;text-align:center}
+  .flyer-track{height:320px}
+  .flyer-slideshow{max-width:100%}
+  .about-slider-track{height:300px}
+}
+</style>
+<base target="_blank">
+<base target="_blank">
+<link rel="icon" href="images/favicon.jpeg">
+<base target="_blank">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="logo">
+    <img src="images/logo.png" alt="Quelle Technologies" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="tel:0742245720" class="nav-cta">📞 Call Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge"><span></span>Open 24 Hours · Nairobi & Nearby</div>
+    <h1>Repair. <em>Restore.</em><br>Revive.</h1>
+    <p class="hero-desc">Professional appliance repair, IT solutions, digital marketing & medical equipment maintenance — all under one roof in Nairobi.</p>
+    <ul class="hero-checks">
+      <li>Same-day visits, 7 days a week</li>
+      <li>Fixed price & instant quotes</li>
+      <li>Dedicated & insured specialists</li>
+      <li>100% satisfaction guarantee</li>
+    </ul>
+    <div class="hero-btns">
+      <a href="tel:0742245720" class="btn-primary">📞 0742 245720</a>
+      <a href="#services" class="btn-outline">Our Services →</a>
+    </div>
+    <div class="hero-rating">
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-text"><strong>4.9</strong> Highly Rated · <strong>20</strong> Google Reviews</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="flyer-slideshow">
+      <div class="flyer-track" id="flyerTrack">
+        <!-- SLIDE 1: Appliance Repair Flyer -->
+        <div class="flyer-slide active">
+          <img src="images/flyer1.jpeg" alt="Home Appliance Repair Services">
+        </div>
+        <!-- SLIDE 2: Dental Chair Maintenance Flyer -->
+        <div class="flyer-slide">
+          <img src="images/flyer2.jpeg" alt="Dental Chair Maintenance Services">
+        </div>
+      </div>
+      <div class="flyer-dots">
+        <button class="flyer-dot active" onclick="goToFlyerSlide(0)" aria-label="Flyer slide 1"></button>
+        <button class="flyer-dot" onclick="goToFlyerSlide(1)" aria-label="Flyer slide 2"></button>
+      </div>
+      <button class="flyer-arrow flyer-prev" onclick="prevFlyerSlide()" aria-label="Previous flyer">❮</button>
+      <button class="flyer-arrow flyer-next" onclick="nextFlyerSlide()" aria-label="Next flyer">❯</button>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.02 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+    0742 245720
+  </div>
+  <div class="trust-item">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    Open 24 Hours
+  </div>
+  <div class="trust-item">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Nairobi & Nearby
+  </div>
+  <div class="trust-item">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    Trusted & Verified
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-sec" id="services">
+  <div class="sec-header">
+    <div class="sec-label">What We Fix & Build</div>
+    <h2 class="sec-title">Our Services</h2>
+    <p class="sec-sub">From a broken fridge to a full IT infrastructure — Quelle Technologies handles it all with speed and expertise.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/applience.png" alt="Appliance" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>Appliance Repair</h3>
+      <p>Fast, reliable repair of household and commercial appliances across Nairobi.</p>
+      <ul class="svc-list">
+        <li>Water Dispenser repair</li>
+        <li>Microwave and oven repair</li>
+        <li>Dish washer repair</li>
+        <li>Washing machine </li>
+        <li>Refrigerator & fridge </li>
+        <li>Tv mounting</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/icon.png" alt="IT" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>IT Solutions</h3>
+      <p>Complete IT support for businesses and individuals — hardware, software, and networking.</p>
+      <ul class="svc-list">
+        <li>Computer repair & setup</li>
+        <li>Network installation</li>
+        <li>Data recovery</li>
+        <li>Software installation & support</li>
+        <li>CCTV & security systems</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/medical.png" alt="Medical" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>Medical Equipment</h3>
+      <p>Specialized hospital equipment repair and preventive maintenance for healthcare facilities.</p>
+      <ul class="svc-list">
+        <li>Hospital equipment repair</li>
+        <li>Preventive maintenance</li>
+        <li>Equipment calibration</li>
+        <li>Emergency repair response</li>
+        <li>Medical device installation</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/marketing.png" alt="Marketing" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>Digital Marketing</h3>
+      <p>Grow your business online with SEO, social media, and data-driven marketing strategies.</p>
+      <ul class="svc-list">
+        <li>Search Engine Optimization (SEO)</li>
+        <li>Google Business Profile setup</li>
+        <li>Social media marketing</li>
+        <li>Content creation & writing</li>
+        <li>Website design & development</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/icon.png" alt="Maintenance" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>Maintenance Contracts</h3>
+      <p>Scheduled preventive maintenance to keep your appliances and equipment in top condition.</p>
+      <ul class="svc-list">
+        <li>Monthly service plans</li>
+        <li>Priority emergency response</li>
+        <li>Business & office packages</li>
+        <li>Hotel & hospitality contracts</li>
+        <li>School & institution plans</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><img src="images/website.png" alt="Website" style="width:28px;height:28px;object-fit:contain"></div>
+      <h3>Website Development</h3>
+      <p>Professional, SEO-optimized websites that rank on Google and convert visitors into clients.</p>
+      <ul class="svc-list">
+        <li>Business website design</li>
+        <li>E-commerce stores</li>
+        <li>Google Maps Pack ranking</li>
+        <li>Mobile-first responsive design</li>
+        <li>Ongoing SEO & updates</li>
+      </ul>
+      <a href="tel:0742245720" class="svc-link">Book Now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-sec" id="about">
+  <div class="about-grid">
+    <div class="about-visual">
+      <div class="about-metric-row">
+        <div class="about-metric">
+          <div class="about-metric-num">4.9</div>
+          <div class="about-metric-lbl">Star Rating</div>
+        </div>
+        <div class="about-metric">
+          <div class="about-metric-num">20+</div>
+          <div class="about-metric-lbl">Reviews</div>
+        </div>
+        <div class="about-metric">
+          <div class="about-metric-num">24/7</div>
+          <div class="about-metric-lbl">Available</div>
+        </div>
+      </div>
+      <a href="tel:0742245720" class="about-phone">
+        <span class="icon">📞</span>
+        <span>0742 245720</span>
+      </a>
+    </div>
+    <div class="about-content">
+      <div class="sec-label">About Us</div>
+      <h3>Nairobi's Trusted Repair & Tech Partner</h3>
+      <p>Quelle Technologies Limited is a tech company based in Nairobi, serving homes, businesses, clinics, and hospitals across the city and nearby areas.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="about-feature-icon"><img src="images/icon.png" alt="IT" style="width:22px;height:22px;object-fit:contain"></div>
+          <div>
+             <h4>Professional Appliance Repair</h4>
+            <p>Expert technicians for refrigerators, water dispensers, and all major household and commercial appliances — available 24 hours a day.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon"><img src="images/applience.png" alt="Location" style="width:22px;height:22px;object-fit:contain"></div>
+          <div>
+            <h4>Medical Engineering</h4>
+            <p>Specialized repair and maintenance of hospital and medical equipment, ensuring healthcare facilities operate without interruption.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon"><img src="images/medical.png" alt="Repair" style="width:22px;height:22px;object-fit:contain"></div>
+          <div>
+            <h4>IT Solutions & Digital Marketing</h4>
+            <p>Full-stack IT support and online marketing services to help your business grow and stay competitive in Nairobi's digital economy.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon"><img src="images/icon.png" alt="Medical" style="width:22px;height:22px;object-fit:contain"></div>
+          <div>
+            <h4>Serving Nairobi & Nearby Areas</h4>
+            <p>From Westlands to Eastleigh, Karen to Kasarani — we come to you. Fast response times across the greater Nairobi region.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Single Photo Slider -->
+  <div class="about-photo-slider">
+    <div class="about-slider-track" id="aboutSliderTrack">
+      <div class="about-slide active">
+        <img src="images/Cooker.jpeg" alt="Cooker repair">
+        <span class="about-slide-caption">Cooker & Oven Repair</span>
+      </div>
+      <div class="about-slide">
+        <img src="images/Refrigerator.jpeg" alt="Refrigerator repair">
+        <span class="about-slide-caption">Refrigerator Repair</span>
+      </div>
+      <div class="about-slide">
+        <img src="images/compsupport.png" alt="IT Solutions">
+        <span class="about-slide-caption">Computer & Network Support</span>
+      </div>
+      <div class="about-slide">
+        <img src="images/med repaire.jpeg" alt="Medical Equipment">
+        <span class="about-slide-caption">Hospital Equipment Service</span>
+      </div>
+    </div>
+    <div class="about-slider-dots">
+      <button class="about-dot active" onclick="goToAboutSlide(0)" aria-label="About slide 1"></button>
+      <button class="about-dot" onclick="goToAboutSlide(1)" aria-label="About slide 2"></button>
+      <button class="about-dot" onclick="goToAboutSlide(2)" aria-label="About slide 3"></button>
+      <button class="about-dot" onclick="goToAboutSlide(3)" aria-label="About slide 4"></button>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="process-sec" id="process">
+  <div class="sec-header">
+    <div class="sec-label">How It Works</div>
+    <h2 class="sec-title">Call. We Come. Problem Solved.</h2>
+    <p class="sec-sub">Getting your appliance or device fixed is simple — we handle everything from diagnosis to repair.</p>
+  </div>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">01</div>
+      <span class="step-icon">📞</span>
+      <h4>Call or WhatsApp</h4>
+      <p>Reach us anytime on 0742 245720. Describe your problem — we're available 24 hours, 7 days a week.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">02</div>
+      <span class="step-icon">🗓️</span>
+      <h4>Book an Appointment</h4>
+      <p>We schedule a convenient visit or you can bring the appliance to us. Same-day service often available.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">03</div>
+      <span class="step-icon">🔍</span>
+      <h4>Diagnosis & Quote</h4>
+      <p>Our technician inspects the problem and provides a clear, honest quote before any work begins.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">04</div>
+      <span class="step-icon">✅</span>
+      <h4>Repair & Guarantee</h4>
+      <p>We fix it right — backed by a service guarantee. You only pay when the job is done to your satisfaction.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-sec" id="reviews">
+  <div class="sec-header">
+    <div class="sec-label">Customer Reviews</div>
+    <h2 class="sec-title">What Our Clients Say</h2>
+  </div>
+  <div class="review-summary">
+    <div class="review-summary-left">
+      <div class="review-big-num">4.9</div>
+      <div class="review-big-stars">★★★★★</div>
+      <div class="review-big-label">Based on 20 Google Reviews</div>
+    </div>
+    <div class="review-bars">
+      <div class="review-bar-row">
+        <div class="review-bar-label">5★</div>
+        <div class="review-bar-track"><div class="review-bar-fill" style="width:90%"></div></div>
+        <div class="review-bar-count">18</div>
+      </div>
+      <div class="review-bar-row">
+        <div class="review-bar-label">4★</div>
+        <div class="review-bar-track"><div class="review-bar-fill" style="width:8%"></div></div>
+        <div class="review-bar-count">2</div>
+      </div>
+      <div class="review-bar-row">
+        <div class="review-bar-label">3★</div>
+        <div class="review-bar-track"><div class="review-bar-fill" style="width:0%"></div></div>
+        <div class="review-bar-count">0</div>
+      </div>
+    </div>
+    <div class="review-badge">
+      <div class="g-icon">G</div>
+      <div>
+        <div class="review-badge-text">Google Reviews</div>
+        <div class="review-badge-sub">Verified ratings</div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-slider-wrapper">
+    <div class="reviews-track" id="reviewsTrack">
+      <div class="review-slide active">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My fridge stopped cooling and I called Quelle Technologies at 10pm. A technician arrived within the hour. It was fixed that same night. Absolutely outstanding service!"</p>
+          <div class="review-author">
+            <div class="review-avatar">SM</div>
+            <div>
+              <div class="review-name">Sarah M.</div>
+              <div class="review-via">Google Review · Nairobi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"They repaired two water dispensers at our office and set up our network at the same visit. Very professional team. We now have a maintenance contract with them."</p>
+          <div class="review-author">
+            <div class="review-avatar">DO</div>
+            <div>
+              <div class="review-name">David O.</div>
+              <div class="review-via">Google Review · Westlands</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Quelle handled our clinic's medical equipment maintenance. They are thorough, on time, and very knowledgeable. Highly recommended for healthcare facilities."</p>
+          <div class="review-author">
+            <div class="review-avatar">FW</div>
+            <div>
+              <div class="review-name">Faith W.</div>
+              <div class="review-via">Google Review · Karen</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-dots">
+      <button class="review-dot active" onclick="goToReviewSlide(0)" aria-label="Review 1"></button>
+      <button class="review-dot" onclick="goToReviewSlide(1)" aria-label="Review 2"></button>
+      <button class="review-dot" onclick="goToReviewSlide(2)" aria-label="Review 3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <h2>Need a Repair? Call Us Now.</h2>
+  <p>Available 24 hours a day, 7 days a week across Nairobi and nearby areas. Fast response guaranteed.</p>
+  <div class="cta-actions">
+    <a href="tel:0742245720" class="btn-white">📞 0742 245720</a>
+    <a href="https://wa.me/254742245720" class="btn-dark">💬 WhatsApp Us</a>
+    <a href="https://www.instagram.com/quelletechnologiesltd" class="btn-dark">📸 Instagram</a>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-sec" id="contact-form">
+  <div class="sec-header">
+    <div class="sec-label">Book a Service</div>
+    <h2 class="sec-title">Request a Repair or Consultation</h2>
+    <p class="sec-sub">Tell us what you need and our team will contact you.</p>
+  </div>
+
+  <form action="https://formsubmit.co/quelletechnologies@gmail.com" method="POST" class="contact-form">
+    <!-- FormSubmit.co settings -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_autoresponse" value="Thank you for contacting Quelle Technologies! Your booking request has been received. Our team will contact you shortly on 0742 245720. — Quelle Technologies Limited">
+    <input type="hidden" name="_next" value="https://quelletechnologies.co.ke">
+
+    <input type="text" name="name" placeholder="Your Full Name" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="text" name="service" placeholder="Service Needed (e.g Fridge Repair)" required>
+    <textarea name="message" rows="5" placeholder="Describe the problem..."></textarea>
+    <button type="submit">Send Request</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo-name">Quelle Technologies Limited</div>
+      <p>IT solutions, digital marketing, and medical engineering. Professional appliance repair & maintenance in Nairobi, Kenya.</p>
+      <div class="footer-contact">
+        <a href="tel:0742245720"><span class="icon">📞</span> 0742 245720</a>
+        <a href="#"><span class="icon">🕐</span> Open 24 Hours</a>
+        <a href="#"><span class="icon">📍</span> Nairobi & Nearby Areas</a>
+        <a href="https://www.instagram.com/quelletechnologiesltd"><span class="icon">📸</span> @quelletechnologiesltd</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Repair Services</h5>
+      <ul class="footer-links">
+        <li><a href="#services">Refrigerator Repair</a></li>
+        <li><a href="#services">Water Dispenser Repair</a></li>
+        <li><a href="#services">Washing Machine Repair</a></li>
+        <li><a href="#services">Air Conditioning</a></li>
+        <li><a href="#services">Microwave & Oven</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Tech Services</h5>
+      <ul class="footer-links">
+        <li><a href="#services">IT Solutions</a></li>
+        <li><a href="#services">Medical Equipment</a></li>
+        <li><a href="#services">Digital Marketing</a></li>
+        <li><a href="#services">Website Development</a></li>
+        <li><a href="#services">SEO Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Areas Served</h5>
+      <ul class="footer-links">
+        <li><a href="#contact">Westlands</a></li>
+        <li><a href="#contact">Kilimani</a></li>
+        <li><a href="#contact">Karen</a></li>
+        <li><a href="#contact">Eastleigh</a></li>
+        <li><a href="#contact">Kasarani & Nearby</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-brand">Quelle Technologies Limited</span>
+    <span class="footer-bottom-copy">© 2025 Quelle Technologies Limited. Nairobi, Kenya. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script>
+// ── ABOUT SECTION PHOTO SLIDER ──
+let currentAboutSlide = 0;
+const aboutSlides = document.querySelectorAll('.about-slide');
+const aboutDots = document.querySelectorAll('.about-dot');
+const totalAboutSlides = aboutSlides.length;
+
+function goToAboutSlide(index) {
+  currentAboutSlide = index;
+  aboutSlides.forEach((slide, i) => {
+    slide.classList.toggle('active', i === index);
+  });
+  aboutDots.forEach((dot, i) => {
+    dot.classList.toggle('active', i === index);
+  });
+}
+
+function nextAboutSlide() {
+  currentAboutSlide = (currentAboutSlide + 1) % totalAboutSlides;
+  goToAboutSlide(currentAboutSlide);
+}
+
+// Auto-play about slider every 3 seconds
+setInterval(nextAboutSlide, 3000);
+
+// ── FLYER SLIDESHOW ──
+let currentFlyerSlide = 0;
+const flyerSlides = document.querySelectorAll('.flyer-slide');
+const flyerDots = document.querySelectorAll('.flyer-dot');
+const totalFlyerSlides = flyerSlides.length;
+let flyerInterval;
+let flyerPaused = false;
+
+function goToFlyerSlide(index) {
+  currentFlyerSlide = index;
+  flyerSlides.forEach((slide, i) => {
+    slide.classList.toggle('active', i === index);
+  });
+  flyerDots.forEach((dot, i) => {
+    dot.classList.toggle('active', i === index);
+  });
+}
+
+function nextFlyerSlide() {
+  currentFlyerSlide = (currentFlyerSlide + 1) % totalFlyerSlides;
+  goToFlyerSlide(currentFlyerSlide);
+}
+
+function prevFlyerSlide() {
+  currentFlyerSlide = (currentFlyerSlide - 1 + totalFlyerSlides) % totalFlyerSlides;
+  goToFlyerSlide(currentFlyerSlide);
+}
+
+function startFlyerSlideshow() {
+  flyerInterval = setInterval(nextFlyerSlide, 3000);
+}
+
+function stopFlyerSlideshow() {
+  clearInterval(flyerInterval);
+}
+
+// Auto-play flyer every 3 seconds
+startFlyerSlideshow();
+
+// Pause on hover
+const flyerSlideshowEl = document.querySelector('.flyer-slideshow');
+if(flyerSlideshowEl){
+  flyerSlideshowEl.addEventListener('mouseenter', () => { flyerPaused = true; stopFlyerSlideshow(); });
+  flyerSlideshowEl.addEventListener('mouseleave', () => { flyerPaused = false; startFlyerSlideshow(); });
+}
+
+// ── REVIEWS SLIDER ──
+let currentReviewSlide = 0;
+const reviewSlides = document.querySelectorAll('.review-slide');
+const reviewDots = document.querySelectorAll('.review-dot');
+const totalReviewSlides = reviewSlides.length;
+
+function goToReviewSlide(index) {
+  currentReviewSlide = index;
+  reviewSlides.forEach((slide, i) => {
+    slide.classList.toggle('active', i === index);
+  });
+  reviewDots.forEach((dot, i) => {
+    dot.classList.toggle('active', i === index);
+  });
+}
+
+function nextReviewSlide() {
+  currentReviewSlide = (currentReviewSlide + 1) % totalReviewSlides;
+  goToReviewSlide(currentReviewSlide);
+}
+
+// Auto-play reviews every 3 seconds
+setInterval(nextReviewSlide, 3000);
+</script>
+
+</body>
+</html>
